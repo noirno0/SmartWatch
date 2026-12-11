@@ -1,49 +1,77 @@
-# Prerequisites
+# ---------- PlatformIO / ESP32 ----------
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+*.elf
+*.bin
+*.map
+
+# ---------- Secrets (never commit these) ----------
+secrets.h
+*.env
+.env
+
+# ---------- KiCad ----------
+*-backups/
+*.kicad_prl
+_autosave-*
+fp-info-cache
+*.bak
+*.lck
+~*.lck
+
+# ---------- 3D printing / CAD (optional, keep STL, ignore autosaves) ----------
+*.autosave
+*~
+
+# ---------- OS junk ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Prerequisites ----------
 *.d
 
-# Compiled Object files
+# ---------- Compiled Object files ----------
 *.slo
 *.lo
 *.o
 *.obj
 
-# Precompiled Headers
+# ---------- Precompiled Headers ----------
 *.gch
 *.pch
 
-# Linker files
+# ---------- Linker files ----------
 *.ilk
 
-# Debugger Files
+# ---------- Debugger Files ----------
 *.pdb
 
-# Compiled Dynamic libraries
+# ---------- Compiled Dynamic libraries ----------
 *.so
 *.dylib
 *.dll
 *.so.*
 
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
+# ---------- Compiled Static libraries ----------
 *.lai
 *.la
 *.a
 *.lib
 
-# Executables
+# ---------- Executables ----------
 *.exe
 *.out
 *.app
 
-# Build directories
+# ---------- Build directories ----------
 [Bb]uild/
 [Bb]uild-*/
 cmake-build-*/
 
-# CMake generated files
+# ---------- CMake generated files ----------
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
@@ -51,18 +79,18 @@ Makefile
 install_manifest.txt
 compile_commands.json
 
-# Temporary files
+# ---------- Temporary files ----------
 *.tmp
 *.log
 *.bak
 *.swp
 
-# vcpkg
+# ---------- vcpkg ----------
 vcpkg_installed/
 
-# debug information files
+# ---------- Debug information files ----------
 *.dwo
 
-# test output & cache
+# ---------- Test output & cache ----------
 Testing/
 .cache/
