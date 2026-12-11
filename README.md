@@ -1,4 +1,4 @@
-# MareWatch
+# MyWatch
 One-line description: ESP32-based smartwatch with time, step counting,
 heart rate, and phone notifications.
 
